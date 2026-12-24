@@ -1,0 +1,10 @@
+files=35037
+valid=35037
+rejected=0
+unique_titles=35037
+unique_urls=35037
+unique_bodies=35037
+min_words=2000
+max_words=80520
+total_words=153871071
+raw_bytes=2078802918

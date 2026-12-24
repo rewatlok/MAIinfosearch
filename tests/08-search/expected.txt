@@ -1,0 +1,24 @@
+QUERY московский авиационный
+COUNT 1
+DOC Московский авиационный институт	https://example.test/a1
+END
+QUERY (красный || желтый) автомобиль
+COUNT 2
+DOC Красный автомобиль у института	https://example.test/a2
+DOC Желтый автомобиль едет	https://example.test/a3
+END
+QUERY руки !ноги
+COUNT 1
+DOC Руки врача	https://example.test/a5
+END
+QUERY красный && желтый
+COUNT 0
+END
+QUERY институт !автомобиль
+COUNT 1
+DOC Московский авиационный институт	https://example.test/a1
+END
+QUERY красный    автомобиль
+COUNT 1
+DOC Красный автомобиль у института	https://example.test/a2
+END

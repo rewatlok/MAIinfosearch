@@ -1,0 +1,151 @@
+@url https://ru.wikipedia.org/wiki/%D0%AE%D0%B6%D0%BD%D0%B0%D1%8F_%D0%9A%D0%BE%D1%80%D0%BE%D0%BD%D0%B0
+@title Южная Корона
+
+Ю́жная Коро́на (лат. Corona Australis, CrA) — созвездие южного полушария неба. Латинское название означает «южная корона» и образует пару с названием Северной Короны. Южная Корона входит в число 48 созвездий, которые во II веке описал Клавдий Птолемей, и в современный список из 88 созвездий. Древние греки видели в этой группе звёзд венок и связывали его со Стрельцом или Центавром. У других народов очертания созвездия напоминали черепаху, страусиное гнездо, шатёр или хижину дамана.
+Звёзды Южной Короны тусклее звёзд Северной Короны, однако самые яркие из них образуют узнаваемую фигуру в форме овала или подковы. По блеску выделяются α и β Южной Короны с видимой звёздной величиной около 4,1. ε Южной Короны — самая яркая на южном небе переменная типа W Большой Медведицы. Созвездие расположено у полосы Млечного Пути. В нём, примерно в 430 световых годах от Солнечной системы, находится одна из ближайших к ней областей звездообразования — пылевая тёмная туманность, известная как молекулярное облако Южной Короны. Здесь наблюдаются звёзды на самых ранних стадиях эволюции. Переменные звёзды R и TY Южной Короны освещают отдельные участки туманности, яркость которых меняется вместе с блеском звёзд.
+
+
+== Название ==
+В 1922 году Международный астрономический союз (МАС) утвердил список 88 современных созвездий. Южная Корона вошла в него под названием Corona Australis. В 1932 году комиссия МАС по обозначениям утвердила список четырёхбуквенных сокращений названий созвездий, в котором Южная Корона фигурировала как Corona Austrina. В 1955 году четырёхбуквенные обозначения были отменены. В настоящее время МАС использует только форму Corona Australis. В английском языке название произносится как /kəˈroʊnə ɔːˈstreɪlɪs/, а форма родительного падежа Coronae — как /kəˈroʊni/.
+
+
+== Положение и условия наблюдения ==
+Южная Корона — небольшое созвездие. На севере оно граничит со Стрельцом, на западе — со Скорпионом, на юге — с Телескопом, на юго-западе — с Жертвенником. Трёхбуквенное обозначение CrA принято МАС в 1922 году. Официальные границы созвездия, установленные в 1930 году бельгийским астрономом Эженом Дельпортом, состоят из четырёх отрезков (см. карту в карточке). В экваториальной системе координат прямое восхождение в пределах созвездия меняется от 17ч 58,3м до 19ч 19,0м, склонение — от −45,52° до −36,77°. Около 30 июня верхняя кульминация Южной Короны приходится на полночь. По площади (128 квадратных градусов) она занимает 80-е место среди созвездий. Южную Корону можно наблюдать лишь южнее 53° с. ш. На Британских островах она находится слишком низко для наблюдений, в Южной Европе видна, а на юге США условия для её наблюдения благоприятны.
+
+
+== Примечательные объекты ==
+
+Южную Корону легко узнать по фигуре, которую образуют её сравнительно тусклые звёзды. По очертаниям она напоминает подкову или овал. Звёзд ярче 4-й величины в созвездии нет. Если принять за предел видимости невооружённым глазом 5,5m, в нём можно различить 21 звезду. Никола Луи де Лакайль обозначил одиннадцать самых заметных звёзд греческими буквами от α до λ, пропустив ι и присвоив обозначение η двум звёздам. Обозначение μ Южной Короны для жёлтой звезды спектрального класса G5.5 III с видимой величиной 5,21m ввёл Иоганн Элерт Боде. Бенджамин Гулд сохранил это обозначение, найдя звезду достаточно яркой.
+
+
+=== Звёзды ===
+
+α Южной Короны (α CrA) традиционно носит собственное имя Альфекка Меридиана. В нём сочетаются арабское название созвездия и латинское слово со значением «южная». Арабское Альфекка означает «разрыв» и указывает на незамкнутую форму звёздной дуги, характерную для обеих Корон. Употребляется и краткая форма имени Меридиана. Это белая звезда главной последовательности в 125 световых годах от Земли. Её видимая звёздная величина составляет 4,10m, спектральный класс — A2 Va. Скорость вращения на экваторе составляет почти 200 км/с, а полный оборот занимает около 14 часов. Как и у Веги, у неё обнаружен избыток инфракрасного излучения, который может свидетельствовать о наличии пылевого диска. Сейчас звезда в 31 раз превосходит Солнце по светимости и в 2,3 раза — по радиусу и массе. В конце своей эволюции она станет белым карликом.
+β Южной Короны — оранжевый гигант в 474 световых годах от Земли. Её спектральный класс — K0 II, видимая звёздная величина — 4,11m. В ходе эволюции звезда перешла из спектрального класса B в класс K. По классу светимости она относится к ярким гигантам. Её светимость в 730 раз выше солнечной, и среди видимых невооружённым глазом звёзд класса K0 она принадлежит к числу наиболее светимых. Возраст звезды составляет 100 млн лет, радиус — 43 солнечных радиуса, масса — от 4,5 до 5 солнечных масс. Блеск α и β Южной Короны настолько близок, что на глаз различить их по яркости невозможно.
+
+Одна из наиболее заметных двойных звёзд созвездия — γ Южной Короны. Это пара жёлто-белых звёзд в 58 световых годах от Земли с периодом обращения 122 года. С 1990 года видимое расстояние между компонентами увеличивалось. Их можно различить в телескоп с апертурой 100 мм. Измеренное угловое расстояние между звёздами составляет 1,3″, позиционный угол — 61°. Суммарная визуальная звёздная величина равна 4,2m. Оба компонента — карлики спектрального класса F8 V со звёздной величиной 5,01m каждый.
+ε Южной Короны — затменная двойная типа W Большой Медведицы. Такие системы относят к контактным двойным — их компоненты соприкасаются. Система расположена в 98 световых годах от Земли. Блеск меняется на четверть звёздной величины с периодом семь часов при среднем значении 4,83m. Спектральный класс — F4VFe-0.8+.
+На южном конце звёздной дуги η¹ и η² Южной Короны образуют оптическую двойную. Обе звезды белые, имеют видимые величины 5,1m и 5,5m и различимы по отдельности невооружённым глазом. Другая легко разрешимая оптическая двойная — κ Южной Короны. Её компоненты имеют блеск 6,3m и 5,6m и находятся примерно в 1000 и 150 световых годах соответственно. Угловое расстояние между ними составляет 21,6″, позиционный угол — 359°. Более яркая звезда пары, κ², имеет голубовато-белый цвет и принадлежит к классу B9 V, а κ¹ — к классу A0 III. λ Южной Короны, находящаяся в 202 световых годах, разрешается на два компонента уже в небольшой телескоп. Главный компонент — белая звезда класса A2 Vn с блеском 5,1m, её спутник имеет величину 9,7m. Угловое расстояние между ними равно 29,2″, позиционный угол — 214°.
+ζ Южной Короны — быстро вращающаяся звезда главной последовательности на расстоянии 221,7 светового года от Земли. Её видимая величина равна 4,8m. Из-за вращения линии водорода в спектре звезды уширены. Спектральный класс — B9 V. Западнее расположена θ Южной Короны — жёлтый гигант класса G8 III с видимой величиной 4,62m. В созвездии находится также одиночная нейтронная звезда RX J1856.5-3754. По одной из оценок, её диаметр составляет 14 км, а расстояние до неё — 140 ± 40 пк, или 460 ± 130 световых лет. Высказанное ранее предположение, что это странная звезда, не подтвердилось.
+
+
+=== Молекулярное облако Южной Короны ===
+
+Молекулярное облако Южной Короны — тёмное молекулярное облако немного севернее β Южной Короны. В его толще видны несколько отражательных туманностей. От ε Южной Короны облако веером простирается к востоку вдоль границы созвездия со Стрельцом. Его масса составляет около 7000 солнечных масс. В нём обнаружены объекты Хербига — Аро, связанные с протозвёздами, и очень молодые звёзды. Облако находится на границе Местного пузыря, в 430 световых годах (130 пк) от Солнечной системы, и принадлежит к числу ближайших областей звездообразования. Первые туманности в нём в 1865 году описал Иоганн Фридрих Юлиус Шмидт.
+
+Между ε и γ Южной Короны находится часть облака, известная как Bernes 157. Это тёмная туманность размером 55′ × 18′, в которой образуются звёзды. У нескольких звёзд в ней видимая величина близка к 13m. Пылевые облака ослабляют их свет на величину до 8m. В центре области активного звездообразования находится скопление Coronet, известное также как скопление R CrA. На его примере изучают образование звёзд и протопланетных дисков.
+R Южной Короны (R CrA) — неправильная переменная звезда, блеск которой меняется от 9,7m до 13,9m. Это бело-голубая звезда класса B5 IIIpe. Она очень молода и продолжает накапливать межзвёздное вещество. Окружающая звезду туманность NGC 6729 частично заслоняет её. Звезда, в свою очередь, освещает туманность, и обе одновременно становятся ярче или слабее. Длина туманности впятеро превышает её ширину, поэтому при наблюдении в телескоп её часто сравнивают с кометой. К скоплению принадлежит и S Южной Короны — карлик спектрального класса G, относящийся к звёздам типа T Тельца.
+Немного севернее расположена другая молодая переменная звезда, TY Южной Короны. Она освещает отражательную туманность NGC 6726/NGC 6727. Блеск звезды нерегулярно меняется от 8,7m до 12,4m, и вместе с ним меняется яркость туманности. Звезда бело-голубая, спектрального класса B8e. Самые крупные молодые звёзды этой области — R, S, T, TY и VV Южной Короны — выбрасывают струи вещества. При их взаимодействии с окружающей газопылевой средой возникают объекты Хербига — Аро, во множестве обнаруженные в окрестностях этих звёзд.
+Рядом с туманностью, уже в созвездии Стрельца, видно шаровое звёздное скопление NGC 6723. Оно находится гораздо дальше и с облаком физически не связано.
+
+
+=== Объекты глубокого космоса ===
+IC 1297 — планетарная туманность с видимой величиной 10,7m. В любительский телескоп при большом увеличении она выглядит как небольшое округлое зеленоватое пятно. Туманность окружает переменную звезду RU Южной Короны со средней видимой величиной 12,9m — звезду Вольфа — Райе класса WC. Угловой диаметр IC 1297 составляет всего 7″. Наблюдатели описывали её очертания как «квадрат с закруглёнными углами», слегка вытянутый с севера на юг. Цвет туманности описывают как голубой, голубовато-зелёный или зеленовато-голубой.
+В направлении Южной Короны видно мало галактик из-за близости созвездия к полосе Млечного Пути. В 35′ к югу от IC 1297 находится NGC 6768 — объект с видимой величиной 11,2m. Это пара сливающихся галактик. Одна из них — вытянутая эллиптическая галактика типа E4, другая — линзообразная типа S0. Галактика IC 4808 с видимой величиной 12,9m расположена на границе с созвездием Телескопа, в 3,9° к западу-юго-западу от β Стрельца. Её угловые размеры составляют 1,9′ × 0,8′. В любительский телескоп можно лишь с трудом различить признаки спиральной структуры. Лучше видны более яркая центральная область и вытянутая с северо-востока на юго-запад форма галактики.
+К юго-востоку от θ и к юго-западу от η Южной Короны находится рассеянное скопление ESO 281-SC24. В его состав входят жёлтая звезда 9-й величины GSC 7914 178 1 и пять звёзд 10–11-й величины. На полпути от θ Южной Короны к θ Скорпиона расположено плотное шаровое скопление NGC 6541. Его блеск по разным оценкам составляет от 6,3m до 6,6m. Скопление можно наблюдать в бинокль или небольшой телескоп. Расстояние до него составляет около 22 000 световых лет, диаметр — около 100 световых лет. Его возраст оценивали примерно в 14 млрд лет. При угловом диаметре 13,1′ скопление частично разрешается на звёзды в крупные любительские телескопы. При апертуре 12 дюймов (около 30 см) видно около 100 отдельных звёзд, однако ядро остаётся неразрешённым.
+
+
+=== Метеорные потоки ===
+Корона-Аустралиды (Corona Australids) — метеорный поток, наблюдаемый ежегодно с 14 по 18 марта. Максимум приходится примерно на 16 марта. Даже в максимуме число метеоров в час обычно невелико. В 1953 году наблюдатели зарегистрировали до шести метеоров в час, в 1956 году — до четырёх, а в 1955 году поток едва выделялся на общем фоне. Однако в 1992 году в максимуме наблюдали 45 метеоров в час. Активность потока меняется от года к году. Продолжительность его действия невелика — всего около шести суток. Поток состоит из мелких метеороидов, крупных тел в нём не обнаружено. Впервые его наблюдали невооружённым глазом в 1935 году, а в 1955 году впервые зарегистрировали методом радиолокации. Скорость входа метеороидов в атмосферу составляет 45 км/с. В 2006 году поток с радиантом близ β Южной Короны получил название «Бета-Корона Аустриниды». Он наблюдается в мае, как и соседний поток майских Микроскопид. Траектории метеороидов этих двух потоков различны, и связь между ними маловероятна.
+
+
+== История ==
+
+Возможно, в Древней Месопотамии Южная Корона была известна как MA.GUR («Ладья») — созвездие, упомянутое в клинописном своде «MUL.APIN». Оно находилось рядом с SUHUR.MASH («Коза-рыба», современный Козерог). По другому толкованию, MA.GUR соответствовала ε Стрельца. MA.GUR относили к числу пятнадцати «звёзд Эа», расположенных в южной части неба.
+Древнее созвездие включено в каталог звёздного неба Клавдия Птолемея «Альмагест».
+В III веке до н. э. древнегреческий поэт Арат описал созвездие в своей дидактической поэме. Отдельного названия для него он не привёл, употребив для обеих Корон общее имя Στεφάνοι (Stephanoi, «Венки»). Во II веке н. э. Клавдий Птолемей включил в созвездие и звезду, которую позднее отнесли к Телескопу и обозначили как α Телескопа.. Всего Птолемей насчитал в созвездии 13 звёзд и назвал его Στεφάνος νότιος (Stephanos notios, «Южный венок»). Другие авторы связывали венок либо с Центавром, либо со Стрельцом, с головы которого он будто бы упал. Отсюда название Corona Sagittarii — «Венец Стрельца». У римлян встречалось сходное название — «Золотой венец Стрельца». В V веке было известно название Parvum Coelum («Полог», «Малое небо»).
+Французский астроном XVIII века Жером Лаланд приводил названия Sertum Australe («Южная гирлянда») и Orbiculus Capitis. Немецкий поэт и писатель Филипп фон Цезен называл созвездие Corolla («Малый венец») или Spira Australis («Южный виток») и связывал его с новозаветным венцом жизни. В XVII веке составитель звёздных карт Юлиус Шиллер отождествлял созвездие с диадемой Соломона. Иногда в этих звёздах видели стрелы в руке Стрельца.
+
+Южную Корону связывали также с мифом о Вакхе и Стимуле. Когда Стимула забеременела от Юпитера, ревнивая Юнона убедила её попросить Юпитера явиться во всём своём божественном великолепии. Смертная женщина не вынесла этого зрелища и сгорела. Её сын Вакх, которым она тогда была беременна, вырос, стал богом вина и поместил на небе венок в память о матери.
+В китайской астрономии звёзды Южной Короны входят в область северной Чёрной Черепахи (北方玄武, Běi Fāng Xuán Wǔ). Саму группу звёзд называли «Небесной черепахой» (ti’en pieh). В эпоху Западной Чжоу по ней определяли начало зимы. Из-за прецессии со временем более точным ориентиром для древних китайских наблюдателей стала «Небесная река» — Млечный Путь, и она сменила в этой роли «Небесную черепаху». Среди арабских названий созвездия встречаются Al Ķubbah («Черепаха»), Al Ĥibā («Шатёр») и Al Udḥā al Na’ām («Страусиное гнездо»). Позднейшее название Al Iklīl al Janūbiyyah европейские авторы передавали по-разному. У Эдмунда Чилмида оно записано как Alachil Elgenubi, у Джованни Баттисты Риччоли — Elkleil Elgenubi, у Цезена — Aladil Algenubi.
+У южноафриканских сан, говоривших на языке цъхам, созвездие называлось ≠nabbe ta !nu («дом из ветвей»). По преданию, этот дом прежде принадлежал капскому даману, а расположение звёзд изображало людей, сидящих полукругом у костра.
+Для буронгов, коренных жителей северо-запада австралийского штата Виктория, Южная Корона была бумерангом Won, который бросил Totyarguil (Альтаир). У аранда Центральной Австралии созвездие изображало куламон — деревянный сосуд с младенцем. Небесные женщины, танцевавшие на Млечном Пути, случайно уронили его на землю. В месте его падения образовался кратер Госсес-Блафф в 175 км к западу от Алис-Спрингс.
+У островитян Торресова пролива Южная Корона входила в более обширное созвездие вместе с частью Стрельца и кончиком хвоста Скорпиона. В нём видели каноэ Тагая. С ним связывали и Плеяды с Орионом — они изображали команду каноэ и носили названия Usiam и Seg соответственно. Согласно мифу, Тагай управлял каноэ, а его спутники без разрешения съели все припасы. В гневе Тагай связал Usiam верёвкой, привязал их к борту и выбросил за борт. Хвост Скорпиона изображал рыбу-прилипалу, а η Стрельца и θ Южной Короны обозначали днище каноэ. На острове Футуна фигуру Южной Короны называли Tanuma, а на островах Туамоту — Na Kaua-ki-Tonga.
+
+
+== Примечания ==
+
+
+== Источники ==
+Allen, Richard Hinckley. Star Names: Their Lore and Meaning. — reprint. — New York, NY : Dover Publications, 1963. — ISBN ((978-0-486-21079-7)).
+Bagnall, Philip M. The Star Atlas Companion : What you need to know about the Constellations. — Springer New York, 2012. — ISBN 978-1-4614-0830-7.
+Bakich, Michael E. The Cambridge Guide to the Constellations. — Cambridge University Press, 1995. — ISBN 978-0-521-44921-2.
+Bakich, Michael E. 1,001 Celestial Wonders to See Before You Die. — Springer Science + Business Media, 2010. — ISBN 978-1-4419-1777-5.
+Coe, Steven R. Nebulae and how to observe them. — New York, New York : Springer, 2007. — ISBN 978-1-84628-482-3.
+Drake, Jeremy J.; Marshall, Herman L.; Dreizler, Stefan; Freeman, Peter E.; Fruscione, Antonella; Juda, Michael; Kashyap, Vinay; Nicastro, Fabrizio; Pease, Deron O.; Wargelin, Bradford J.; Werner, Klaus (Июнь 2002). Is RX J1856.5−3754 a Quark Star?. The Astrophysical Journal. 572 (2): 996—1001. arXiv:astro-ph/0204159. Bibcode:2002ApJ...572..996D. doi:10.1086/340368. S2CID 18481546.
+Ellyett, C. D.; Keay, C. S. L. (1956). Radio Echo Observations of Meteor Activity in the Southern Hemisphere. Australian Journal of Physics. 9 (4): 471—480. Bibcode:1956AuJPh...9..471E. doi:10.1071/PH560471.
+Falkner, David E. The Mythology of the Night Sky: An Amateur Astronomer's Guide to the Ancient Greek and Roman Legends. — New York, New York : Springer, 2011. — ISBN 978-1-4614-0136-0.
+Griffiths, Martin. Planetary Nebulae and How to Observe Them. — Springer, 2012. — ISBN 978-1-4614-1781-1.
+Hamacher, Duane W.; Frew, David J. (2010). An Aboriginal Australian Record of the Great Eruption of Eta Carinae. Journal of Astronomical History & Heritage. 13 (3): 220—234. arXiv:1010.4610. Bibcode:2010JAHH...13..220H. doi:10.3724/SP.J.1440-2807.2010.03.06. S2CID 118454721.
+Ho, W. C. G.; Kaplan, D. L.; Chang, P.; Van Adelsberg, M.; Potekhin, A. Y. (Март 2007). Magnetic hydrogen atmosphere models and the neutron star RX J1856.5–3754. Monthly Notices of the Royal Astronomical Society. 375 (3): 821—830. arXiv:astro-ph/0612145v1. Bibcode:2007MNRAS.375..821H. doi:10.1111/j.1365-2966.2006.11376.x. S2CID 2046995.
+Jenniskens, Peter (Июль 1994). Meteor stream activity I. The annual streams. Astronomy and Astrophysics. 287: 990—1013. Bibcode:1994A&A...287..990J.
+Jopek, T. J.; Koten, P.; Pecina, P. (Май 2010). Meteoroid streams identification amongst 231 Southern hemisphere video meteors. Monthly Notices of the Royal Astronomical Society. 404 (2): 867—875. Bibcode:2010MNRAS.404..867J. doi:10.1111/j.1365-2966.2010.16316.x.
+Makemson, Maud Worcester. The Morning Star Rises: an account of Polynesian astronomy. — Yale University Press, 1941.
+Malin, David. Hartung's Astronomical Objects for Southern Telescopes: A Handbook for Amateur Observers / David Malin, David J. Frew. — Cambridge, United Kingdom : Cambridge University Press, 1995. — ISBN 978-0-521-55491-6.
+Malin, David. The Corona Australis nebula (NGC 6726-27-29) . Australian Astronomical Observatory (август 2010). Дата обращения: 4 июля 2012. Архивировано из оригинала 30 сентября 2012 года.
+Moore, Patrick. Cambridge Guide to Stars and Planets / Patrick Moore, Wil Tirion. — Cambridge, United Kingdom : Cambridge University Press, 1997. — ISBN 978-0-521-58582-8.
+Moore, Patrick. The Data Book of Astronomy. — Institute of Physics Publishing, 2000. — ISBN 978-0-7503-0620-1.
+Moore, Patrick. Stargazing: Astronomy without a Telescope. — Cambridge, United Kingdom : Cambridge University Press, 2000. — ISBN 978-0-521-79445-9.
+Moore, Patrick. The Observer's Year: 366 Nights of the Universe. — Springer, 2005. — ISBN 978-1-85233-884-8.
+Moore, Patrick. Patrick Moore's Data Book of Astronomy / Patrick Moore, Robin Rees. — Cambridge University Press, 2011. — ISBN 978-1-139-04070-9.
+Motz, Lloyd. The Constellations / Lloyd Motz, Carol Nathanson. — New York City : Doubleday, 1988. — ISBN 978-0-385-17600-2.
+Motz, Lloyd. The Constellations: An Enthusiast's Guide to the Night Sky / Lloyd Motz, Carol Nathanson. — London, United Kingdom : Aurum Press, 1991. — ISBN 978-1-85410-088-7.
+O'Meara, Stephen James. The Caldwell Objects. — Cambridge, United Kingdom : Cambridge University Press, 2002. — ISBN 978-0-521-82796-6.
+O'Meara, Stephen James. Deep-Sky Companions: The Secret Deep. — Cambridge, United Kingdom : Cambridge University Press, 2011. — ISBN 978-0-521-19876-9.
+Porter, Deborah Lynn. From Deluge to Discourse: Myth, History, and the Generation of Chinese Fiction. — Albany, New York : SUNY Press, 1996. — ISBN 978-0-7914-3034-7.
+The Corona Australis Star Forming Region // Handbook of Star Forming Regions. — ASP Monograph Publications, 2008. — Vol. II: The Southern Sky.
+Ridpath, Ian. Stars and Planets Guide (5th ed.) / Ian Ridpath, Wil Tirion. — Princeton, New Jersey : Princeton University Press, 2017. — ISBN 978-0-69-117788-5.
+Rogers, J. H. (1998). Origins of the ancient constellations: I. The Mesopotamian traditions. Journal of the British Astronomical Association. 108 (1): 9—28. Bibcode:1998JBAA..108....9R.
+Rogers, L. J.; Keay, C. S. L. (1993). Stohl, J.; Williams, I.P. (eds.). Observations of some southern hemisphere meteor showers. Meteoroids and Their Parent Bodies, Proceedings of the International Astronomical Symposium Held at Smolenice, Slovakia, July 6–12, 1992: 273—276. Bibcode:1993mtpb.conf..273R.
+Royer, F.; Zorec, J.; Gómez, A.E. (Февраль 2007). Rotational velocities of A-type stars. III. Velocity distributions. Astronomy & Astrophysics. 463 (2). Astronomy and Astrophysics: 671—682. arXiv:astro-ph/0610785. Bibcode:2007A&A...463..671R. doi:10.1051/0004-6361:20065224. S2CID 18475298.
+Russell, Henry Norris (Октябрь 1922). The new international symbols for the constellations. Popular Astronomy. 30: 469. Bibcode:1922PA.....30..469R.
+Sherrod, P. Clay. A Complete Manual of Amateur Astronomy: Tools and Techniques for Astronomical Observations / P. Clay Sherrod, Thomas L. Koed. — Courier Dover Publications, 2003. — ISBN 978-0-486-42820-8.
+Simpson, Phil. Guidebook to the Constellations : Telescopic Sights, Tales, and Myths. — Springer New York, 2012. — ISBN 978-1-4419-6940-8.
+Staal, Julius D. W. The New Patterns in the Sky: Myths and Legends of the Stars. — McDonald and Woodward Publishing Company, 1988. — ISBN 978-0-939923-04-5.
+Steinicke, Wolfgang. Observing and Cataloging Nebulae and Star Clusters: From Herschel to Dreyer. — Cambridge University Press, 2010. — ISBN 978-0-521-19267-5.
+Wagman, Morton. Lost Stars: Lost, Missing and Troublesome Stars from the Catalogues of Johannes Bayer, Nicholas Louis de Lacaille, John Flamsteed, and Sundry Others. — Blacksburg, VA : The McDonald & Woodward Publishing Company, 2003. — ISBN 978-0-939923-78-6.
+Wang, Hongchi; Mundt, Reinhard; Henning, Thomas; Apai, Dániel (20 декабря 2004). Optical Outflows in the R Coronae Australis Molecular Cloud (PDF). The Astrophysical Journal. 617 (2): 1191—1203. Bibcode:2004ApJ...617.1191W. doi:10.1086/425493. S2CID 55338020. Архивировано из оригинала (PDF) 28 октября 2005.
+Weiss, A. A. (1957). Meteor Activity in the Southern Hemisphere. Australian Journal of Physics. 10 (2): 299—308. Bibcode:1957AuJPh..10..299W. doi:10.1071/PH570299.
+
+
+=== Электронные источники ===
+AEEA (Activities of Exhibition and Education in Astronomy) 天文教育資訊網 2006 年 7 月 2 日 (кит. тайв.) (2006). Дата обращения: 15 июля 2012. Архивировано из оригинала 16 июля 2011 года.
+Bakich, Michael E. Podcast: Night-sky targets for June 26 – July 3, 2009 . Astronomy (25 июня 2009). Дата обращения: 21 августа 2012. (по подписке)
+Bakich, Michael E. Observing podcast: Corona Australis, the Castaway Cluster, and the Red Spider Nebula  (26 августа 2010). Дата обращения: 21 августа 2012. (по подписке)
+Bakich, Michael E. Open cluster M26, globular cluster M56, and spiral galaxy IC 4808 . Astronomy (18 августа 2011). Дата обращения: 21 августа 2012. (по подписке)
+Bakich, Michael E. Globular cluster NGC 6541, planetary nebula NGC 6563, and irregular galaxy IC 4662 . Astronomy (5 июля 2012). Дата обращения: 21 августа 2012. (по подписке)
+Hamacher, Duane. Impact Craters in Aboriginal Dreamings, Part 2: Tnorala (Gosses Bluff) . Australian Aboriginal Astronomy. Aboriginal Astronomy Project (28 марта 2011). Дата обращения: 24 сентября 2012.
+Corona Australis, constellation boundary . The Constellations. International Astronomical Union. Дата обращения: 3 июля 2012.
+Kaler, Jim. Alfecca Meridiana . Stars. University of Illinois. Дата обращения: 15 августа 2012.
+Kaler, Jim. Beta Coronae Australis . Stars. University of Illinois. Дата обращения: 5 июля 2012.
+Kaler, Jim. Epsilon Coronae Australis . Stars. University of Illinois. Дата обращения: 5 июля 2012.
+Jet Propulsion Laboratory. Classifications for NGC 6768: 2 Classifications found in NED . NASA/IPAC Extragalactic Database. California Institute of Technology/National Aeronautics and Space Administration (2011). Дата обращения: 20 августа 2012.
+Lloyd, Lucy. Story: ≠nabbe ta !nu (Corona Australis) . The Digital Bleek & Lloyd. University of Cape Town (11 октября 1873). Дата обращения: 16 августа 2012.
+Ridpath, Ian. Constellations . Дата обращения: 25 августа 2012.
+Ridpath, Ian. Corona Australis . Star Tales (1988). Дата обращения: 3 июля 2012.
+Streicher, Magda. The Southern Queen's Crown . Deepsky Delights. The Astronomical Society of Southern Africa (август 2008). Дата обращения: 17 августа 2012.
+SIMBAD
+
+Alpha Coronae Australis . SIMBAD Astronomical Database. Centre de Données astronomiques de Strasbourg. Дата обращения: 3 июля 2012.
+Beta Coronae Australis . SIMBAD Astronomical Database. Centre de Données astronomiques de Strasbourg. Дата обращения: 3 июля 2012.
+LTT 7565 (Gamma Coronae Australis) . SIMBAD Astronomical Database. Centre de Données astronomiques de Strasbourg. Дата обращения: 3 июля 2012.
+HR 7226 (Gamma Coronae Australis A) . SIMBAD Astronomical Database. Centre de Données astronomiques de Strasbourg. Дата обращения: 3 июля 2012.
+HR 7227 (Gamma Coronae Australis B) . SIMBAD Astronomical Database. Centre de Données astronomiques de Strasbourg. Дата обращения: 3 июля 2012.
+Epsilon Coronae Australis . SIMBAD Astronomical Database. Centre de Données astronomiques de Strasbourg. Дата обращения: 5 июля 2012.
+HR 6953 (Kappa² Coronae Australis) . SIMBAD Astronomical Database. Centre de Données astronomiques de Strasbourg. Дата обращения: 17 августа 2012.
+HR 6952 (Kappa¹ Coronae Australis) . SIMBAD Astronomical Database. Centre de Données astronomiques de Strasbourg. Дата обращения: 17 августа 2012.
+Lambda Coronae Australis . SIMBAD Astronomical Database. Centre de Données astronomiques de Strasbourg. Дата обращения: 21 июля 2012.
+HR 7050 (Mu Coronae Australis) . SIMBAD Astronomical Database. Centre de Données astronomiques de Strasbourg. Дата обращения: 8 сентября 2012.
+Zeta Coronae Australis . SIMBAD Astronomical Database. Centre de Données astronomiques de Strasbourg. Дата обращения: 9 июля 2012.
+Theta Coronae Australis . SIMBAD Astronomical Database. Centre de Données astronomiques de Strasbourg. Дата обращения: 15 августа 2012.
+R Coronae Australis . SIMBAD Astronomical Database. Centre de Données astronomiques de Strasbourg. Дата обращения: 4 июля 2012.
+TY Coronae Australis . SIMBAD Astronomical Database. Centre de Données astronomiques de Strasbourg. Дата обращения: 6 июля 2012.
+RU Coronae Australis . SIMBAD Astronomical Database. Centre de Données astronomiques de Strasbourg. Дата обращения: 11 июля 2012.
+
+
+== Ссылки ==
+
+Южная Корона в фотографическом атласе созвездий (англ.)
+Изображения Южной Короны эпохи Средневековья и раннего Нового времени в иконографической базе Института Варбурга (англ.)
+Южная Корона Архивная копия от 4 марта 2016 на Wayback Machine на wikisky.org (англ.)
+Астромиф: Южная Корона

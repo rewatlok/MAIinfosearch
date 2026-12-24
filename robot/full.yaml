@@ -1,0 +1,15 @@
+db:
+  path: work/full.sqlite3
+logic:
+  manifest: ../tests/01-corpus/out/01-1-spisok-dokumentov.tsv
+  sources:
+    ru.wikipedia.org: Википедия
+    hrono.ru: Хронос
+    www.hrono.ru: Хронос
+  delay_seconds: 2
+  revisit_seconds: 604800
+  timeout_seconds: 40
+  retry_seconds: 60
+  retry_max_seconds: 3600
+  max_html_bytes: 67108864
+  watch: false

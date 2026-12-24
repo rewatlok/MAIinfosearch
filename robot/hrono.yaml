@@ -1,0 +1,30 @@
+db:
+  path: C:/Users/rewat/AppData/Local/Temp/mai-ir-hrono/hrono.sqlite3
+logic:
+  workers: 8
+  delay_seconds: 0.05
+  revisit_seconds: 604800
+  timeout_seconds: 40
+  retry_seconds: 30
+  retry_max_seconds: 3600
+  max_html_bytes: 67108864
+  watch: false
+  sources:
+    hrono.ru: Хронос
+    www.hrono.ru: Хронос
+  sitemaps:
+    - 'https://hrono.ru/sitemap/sitemap.xml'
+    - 'https://hrono.ru/sitemap/sitemap_0.xml'
+    - 'https://hrono.ru/sitemap/sitemap_1.xml'
+    - 'https://hrono.ru/sitemap/sitemap_2.xml'
+    - 'https://hrono.ru/sitemap/sitemap_3.xml'
+    - 'https://hrono.ru/sitemap/sitemap_4.xml'
+    - 'https://hrono.ru/sitemap/sitemap_5.xml'
+    - 'https://hrono.ru/sitemap/sitemap_6.xml'
+    - 'https://hrono.ru/sitemap/sitemap_7.xml'
+    - 'https://hrono.ru/sitemap/sitemap_8.xml'
+    - 'https://hrono.ru/sitemap/sitemap_9.xml'
+    - 'https://hrono.ru/sitemap/sitemap_10.xml'
+    - 'https://hrono.ru/sitemap/sitemap_11.xml'
+    - 'https://hrono.ru/sitemap/sitemap_12.xml'
+    - 'https://hrono.ru/sitemap/sitemap_13.xml'

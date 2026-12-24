@@ -1,0 +1,184 @@
+Сборка и автотесты. Python 3.13.3
+ЛР 01 — 01-corpus
+[stats]
+Документов: 5
+Сырой размер, байт: 671
+Текст, байт: 283
+Средний размер файла, байт: 134.2
+Средний текст, байт: 56.6
+[ЛР 01 Корпус]
+  Хронос: 7343 / 35037 = 20.96% (порог 20%)
+  OK
+C++: 1/1
+
+[test_audit.py]
+Unicode length, uniqueness, format and Chronos URL tests passed
+PASS
+ЛР 02 — 02-robot
+[ЛР 02 Снимки робота]
+  hrono.ru: 52127 байт HTML, повторный ответ 200, HTML не изменился
+  ru.wikipedia.org: 405939 байт HTML, повторный ответ 304
+  OK
+C++: 1/1
+
+[test_robot.py]
+test_200_same_digest_then_changed_raw_html_and_timestamp (__main__.RobotTests.test_200_same_digest_then_changed_raw_html_and_timestamp) ... ok
+test_304_with_both_validators_no_snapshot_write (__main__.RobotTests.test_304_with_both_validators_no_snapshot_write) ... ok
+test_entire_manifest_imports_offline_without_loss (__main__.RobotTests.test_entire_manifest_imports_offline_without_loss) ... ok
+test_extraction_skips_site_chrome_and_preserves_inline_words (__main__.RobotTests.test_extraction_skips_site_chrome_and_preserves_inline_words) ... ok
+test_incomplete_200_is_retried_without_storing_partial_html (__main__.RobotTests.test_incomplete_200_is_retried_without_storing_partial_html) ... ok
+test_kill_during_second_document_then_resume_from_same_url (__main__.RobotTests.test_kill_during_second_document_then_resume_from_same_url) ... ok
+test_normalization_manifest_duplicates_and_named_sources (__main__.RobotTests.test_normalization_manifest_duplicates_and_named_sources) ... ok
+test_portable_evidence_matches_all_recorded_measurements_and_sample_urls (__main__.RobotTests.test_portable_evidence_matches_all_recorded_measurements_and_sample_urls) ... ok
+test_retry_after_503_keeps_snapshot_and_allows_other_source (__main__.RobotTests.test_retry_after_503_keeps_snapshot_and_allows_other_source) ... ok
+test_watch_automatically_revisits_and_respects_delay (__main__.RobotTests.test_watch_automatically_revisits_and_respects_delay) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 21.066s
+
+OK
+
+[test_hrono.py]
+test_export_keeps_long_hrono_page_and_skips_the_rest (__main__.HronoTests.test_export_keeps_long_hrono_page_and_skips_the_rest) ... ok
+test_extract_keeps_hrono_text_and_drops_site_chrome (__main__.HronoTests.test_extract_keeps_hrono_text_and_drops_site_chrome) ... ok
+test_extract_keeps_wikipedia_article_text (__main__.HronoTests.test_extract_keeps_wikipedia_article_text) ... ok
+test_foreign_sitemap_url_is_rejected (__main__.HronoTests.test_foreign_sitemap_url_is_rejected) ... ok
+test_hrono_config_uses_sitemaps (__main__.HronoTests.test_hrono_config_uses_sitemaps) ... ok
+test_sitemap_gives_only_source_urls (__main__.HronoTests.test_sitemap_gives_only_source_urls) ... ok
+test_title_gets_hrono_mark_when_wikipedia_has_same_title (__main__.HronoTests.test_title_gets_hrono_mark_when_wikipedia_has_same_title) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.156s
+
+OK
+PASS
+ЛР 03 — 03-tokens
+[tokstat]
+Документов: 5
+Токенов: 20
+Минимум токенов в документе: 2
+Максимум токенов в документе: 5
+Среднее число токенов в документе: 4.0
+Средняя длина токена: 6.45
+Секунд: 0.000
+Килобайт текста в секунду: 276367.2
+[ЛР 03 Токенизация]
+  Ёж--ёж, Санкт-Петербург 1812 -> [еж] [еж] [санкт] [петербург] [1812]
+  OK
+C++: 1/1
+PASS
+ЛР 04 — 04-stemming
+[stemstat]
+Документов: 5
+Токенов: 20
+Средняя длина токена: 6.45
+Термов после стемминга: 17
+Средняя длина терма: 5.29
+Секунд: 0.000
+[ЛР 04 Стемминг]
+  институт -> институт
+  института -> институт
+  слонов -> слон
+  бивень -> бивен
+  бивни -> бивн
+  ёж -> еж
+  дом -> дом
+  AБВами -> aбвами
+  1861 -> 1861
+  OK
+C++: 1/1
+
+[quality/evaluate.py]
+Без стемминга
+  Запрос: слон
+    Азиатский слон
+  Запрос: мамонты
+    Шерстистый мамонт
+  Запрос: бивень
+    Мамонты
+  Нужных найдено: 3
+  Лишних найдено: 0
+  Нужных пропущено: 4
+  Точность: 3/3
+  Полнота: 3/7
+
+Со стеммингом
+  Запрос: слон
+    Боевые слоны
+    Азиатский слон
+    Шерстистый мамонт
+  Запрос: мамонты
+    Мамонты
+    Мамонтов, Савва Иванович
+    Шерстистый мамонт
+  Запрос: бивень
+    Мамонты
+  Нужных найдено: 6
+  Лишних найдено: 1
+  Нужных пропущено: 1
+  Точность: 6/7
+  Полнота: 6/7
+
+PASS
+PASS
+ЛР 05 — 05-zipf
+[zipf]
+Термов: 17
+Константа Ципфа C: 2
+Топ:
+1	2	автомобил
+2	2	институт
+3	2	рук
+4	1	авиационн
+5	1	быстр
+6	1	врач
+7	1	готовит
+8	1	едет
+9	1	желт
+10	1	и
+11	1	инженер
+12	1	красн
+13	1	московск
+14	1	ног
+15	1	стоит
+[ЛР 05 Закон Ципфа]
+  Ранг 3: в корпусе 2, по Ципфу 2/3 = 0.6667
+  OK
+C++: 1/1
+
+[check_zipf.py]
+Учебный набор: 17 основ, 20 токенов, 14 единичных основ.
+Полный корпус: 1515650 рангов, 161505432 вхождений, единичных основ: 719206
+PASS
+ЛР 07 — 07-index
+[index]
+Документов: 5
+Термов: 17
+Средняя длина терма: 5.29
+Размер индекса, байт: 735
+Секунд: 0.001
+Документов в секунду: 5000.0
+Килобайт текста в секунду: 276.4
+[ЛР 07 Булев индекс]
+  OK
+C++: 1/1
+
+[check_index.py]
+Полный индекс: 35037 документов, 1515650 основ. OK
+PASS
+ЛР 08 — 08-search
+[ЛР 08 Булев поиск]
+  OK
+C++: 1/1
+
+[check.py]
+6 запросов: побайтовое совпадение с expected.txt
+Дополнительный запрос
+QUERY московский авиационный институт
+COUNT 1
+DOC Московский авиационный институт	https://example.test/a1
+END
+реформа 1861: COUNT 907
+PASS
+C++: 7/7
+PASS

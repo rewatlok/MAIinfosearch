@@ -1,0 +1,2 @@
+* -text
+idx/*.bin filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,121 @@
+[
+  {
+    "query": "манифест об отмене крепостного права",
+    "goal": "Прочитать текст манифеста Александра II от 19 февраля 1861 года.",
+    "sources": [
+      {
+        "site": "ru.wikipedia.org",
+        "checked_utc": "2026-12-23T21:57:49Z",
+        "search_url": "https://ru.wikipedia.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=5&format=json&utf8=1&srsearch=манифест об отмене крепостного права",
+        "top": [
+          {"rank": 1, "title": "Отмена крепостного права в России", "pageid": 36813},
+          {"rank": 2, "title": "Крепостное право в России", "pageid": 4133018},
+          {"rank": 3, "title": "Манифест о трёхдневной барщине", "pageid": 1269349},
+          {"rank": 4, "title": "Крепостное право", "pageid": 7264},
+          {"rank": 5, "title": "Отмена крепостного права на территории Курземе, Видземе и Латгалии", "pageid": 8853497}
+        ]
+      },
+      {
+        "site": "hrono.ru",
+        "checked_utc": "2026-12-23T21:54:27Z",
+        "search_url": "https://www.google.com/search?hl=ru&num=5&q=site:hrono.ru манифест об отмене крепостного права",
+        "top": [
+          {"rank": 1, "title": "Крестьянская реформа 1861 г.", "url": "https://hrono.ru/"},
+          {"rank": 2, "title": "Манифест «К русскому народу». 13 декабря 1825 г.", "url": "https://www.hrono.ru/dokum/"},
+          {"rank": 3, "title": "Василий Ключевский", "url": "https://hrono.ru/libris/lib_k/klyuch86"},
+          {"rank": 4, "title": "Любовь ГОГИНА", "url": "https://www.hrono.ru/proekty/parus/ggn0811"},
+          {"rank": 5, "title": "М.А. Ковальчук, А.А. Тесля", "url": "https://www.hrono.ru/libris/lib_t/kaver_tes09"}
+        ]
+      }
+    ]
+  },
+  {
+    "query": "Брестский мирный договор 1918",
+    "goal": "Найти текст Брестского мира 1918 года.",
+    "sources": [
+      {
+        "site": "ru.wikipedia.org",
+        "checked_utc": "2026-12-23T21:57:49Z",
+        "search_url": "https://ru.wikipedia.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=5&format=json&utf8=1&srsearch=Брестский мирный договор 1918",
+        "top": [
+          {"rank": 1, "title": "Брестский мир", "pageid": 91287},
+          {"rank": 2, "title": "Брестский мир с УНР", "pageid": 2543725},
+          {"rank": 3, "title": "Бухарестский мирный договор (1918)", "pageid": 710279},
+          {"rank": 4, "title": "Батумская мирная конференция", "pageid": 3642677},
+          {"rank": 5, "title": "Компьенское перемирие (1918)", "pageid": 903272}
+        ]
+      },
+      {
+        "site": "hrono.ru",
+        "checked_utc": "2026-12-23T21:58:03Z",
+        "search_url": "https://www.google.com/search?hl=ru&num=5&q=site:hrono.ru Брестский мирный договор 1918",
+        "top": [
+          {"rank": 1, "title": "Брестского мирного договора 1918 года", "url": "https://hrono.ru/dokum/brest1918"},
+          {"rank": 2, "title": "Брестский мир", "url": "https://www.hrono.ru/dokum/191_dok/19180303brest"},
+          {"rank": 3, "title": "Об отношении к Брестскому миру", "url": "https://hrono.ru/dokum/191_dok/191812brest"},
+          {"rank": 4, "title": "В.И. Ленин", "url": "https://www.hrono.ru/libris/lenin/19180314ratif"}
+        ]
+      }
+    ]
+  },
+  {
+    "query": "Судебник 1497 года",
+    "goal": "Прочитать статьи Судебника 1497 года.",
+    "sources": [
+      {
+        "site": "ru.wikipedia.org",
+        "checked_utc": "2026-12-23T21:57:49Z",
+        "search_url": "https://ru.wikipedia.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=5&format=json&utf8=1&srsearch=Судебник 1497 года",
+        "top": [
+          {"rank": 1, "title": "Судебник 1497 года", "pageid": 260282},
+          {"rank": 2, "title": "Судебник Ивана IV", "pageid": 299291},
+          {"rank": 3, "title": "Крестьянский выход", "pageid": 2420193},
+          {"rank": 4, "title": "Лихие люди", "pageid": 1609452},
+          {"rank": 5, "title": "1497 год", "pageid": 4739}
+        ]
+      },
+      {
+        "site": "hrono.ru",
+        "checked_utc": "2026-12-23T21:58:24Z",
+        "search_url": "https://www.google.com/search?hl=ru&num=5&q=site:hrono.ru Судебник 1497 года",
+        "top": [
+          {"rank": 1, "title": "Судебник 1497 года", "url": "https://www.hrono.ru/dokum/1497sudeb"},
+          {"rank": 2, "title": "Иван III Васильевич", "url": "https://www.hrono.ru/biograf/bio_i/"},
+          {"rank": 3, "title": "Предметный указатель СУ", "url": "https://www.hrono.ru/organ/ukaz_s/"},
+          {"rank": 4, "title": "Иван III Васильевич", "url": "https://www.hrono.ru/biograf/bio_i/"},
+          {"rank": 5, "title": "Иван III Васильевич", "url": "https://www.hrono.ru/biograf/bio_i/"}
+        ]
+      }
+    ]
+  },
+  {
+    "query": "Повесть временных лет перевод Лихачёва",
+    "goal": "Открыть перевод Повести временных лет, выполненный Д. С. Лихачёвым.",
+    "sources": [
+      {
+        "site": "ru.wikipedia.org",
+        "checked_utc": "2026-12-23T21:57:49Z",
+        "search_url": "https://ru.wikipedia.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=5&format=json&utf8=1&srsearch=Повесть временных лет перевод Лихачёва",
+        "top": [
+          {"rank": 1, "title": "Повесть временных лет", "pageid": 1035},
+          {"rank": 2, "title": "Олег Вещий", "pageid": 741878},
+          {"rank": 3, "title": "Лихачёв, Дмитрий Сергеевич", "pageid": 9985},
+          {"rank": 4, "title": "Синеус и Трувор", "pageid": 175787},
+          {"rank": 5, "title": "Кий (князь)", "pageid": 19844}
+        ]
+      },
+      {
+        "site": "hrono.ru",
+        "checked_utc": "2026-12-23T21:58:54Z",
+        "search_url": "https://www.google.com/search?hl=ru&num=5&q=site:hrono.ru Повесть временных лет перевод Лихачёва",
+        "top": [
+          {"rank": 1, "title": "Повесть временных лет", "url": "https://www.hrono.ru/dokum/povest5"},
+          {"rank": 2, "title": "Повесть временных лет", "url": "https://hrono.ru/dokum/povest3"},
+          {"rank": 3, "title": "Повесть временных лет", "url": "https://www.hrono.ru/dokum/"},
+          {"rank": 4, "title": "Повесть временных лет", "url": "https://www.hrono.ru/dokum/povest4"},
+          {"rank": 5, "title": "Павлов, Панова, Пахомкина...", "url": "https://hrono.ru/libris/lib_p/"}
+        ]
+      }
+    ]
+  }
+]

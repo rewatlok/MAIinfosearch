@@ -1,0 +1,15 @@
+db:
+  path: work/sample.sqlite3
+logic:
+  delay_seconds: 2
+  revisit_seconds: 86400
+  timeout_seconds: 40
+  retry_seconds: 30
+  retry_max_seconds: 3600
+  watch: false
+  sources:
+    ru.wikipedia.org: Википедия
+    hrono.ru: Хронос
+  urls:
+    - 'https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D1%82%D0%BC%D0%BE%D1%81_II'
+    - 'http://hrono.ru/libris/lib_we/6vov102.php'
